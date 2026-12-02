@@ -34,9 +34,9 @@ const orbs = [
 export default function Hero() {
   const { text } = useTypewriter([
     'Desenvolvedor Full Stack',
-    'Python · JS/TS · React · Node.js',
+    'Python · React · Flask · JS/TS',
+    'APIs REST · QA Automatizado · IA',
     'Fundador da AZ1 Agência Digital',
-    'APIs REST · QA Automatizado · IA/LLM',
   ]);
 
   const scrollTo = (selector) => {

@@ -13,21 +13,21 @@ const skills = [
 
 const techChips = [
   'Python',
+  'Flask',
   'JavaScript',
   'TypeScript',
   'React',
   'Node.js',
-  'Flask',
+  'APIs REST',
   'Pytest',
   'TDD / SDD',
   'JWT',
   'CI/CD',
   'GitHub Actions',
-  'GenAI / LLM',
+  'Postman',
+  'LLMs / Prompt Eng.',
+  'Tailwind CSS',
   'Git',
-  'HTML5',
-  'CSS3',
-  'SEO',
 ];
 
 function getBarColor(level) {
@@ -92,7 +92,7 @@ function HighlightedBio() {
   ];
 
   const text =
-    'Desenvolvedor Full Stack com foco em Python, JavaScript/TypeScript, React, Node.js, Flask e APIs REST. Desenvolvo aplicações web e integrações com IA, aplicando testes automatizados com Pytest, TDD, CI/CD e GitHub Actions para entregar soluções mais confiáveis. Fundador da AZ1 Agência Digital, criei o JobFit AI (SaaS com IA) e entreguei soluções sob medida para clientes. Formado em Análise e Desenvolvimento de Sistemas pela Faculdade Impacta.';
+    'Desenvolvedor Full Stack com foco em desenvolvimento web moderno, APIs REST e testes automatizados (Python, Flask, JavaScript/TypeScript, React e Node.js). Aplico IA, Pytest, TDD e CI/CD via GitHub Actions para entregar código limpo e testável. Fundador da AZ1 Agência Digital, criei o JobFit AI (SaaS com IA) e entrego soluções web sob medida. Graduando em Análise e Desenvolvimento de Sistemas pela Faculdade Impacta.';
 
   // Build regex from highlights (escape special chars)
   const escaped = highlights.map((h) =>

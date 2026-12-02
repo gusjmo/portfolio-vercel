@@ -37,16 +37,18 @@ const fadeUp = {
 
 const skills = [
   'Python',
+  'Flask',
   'JavaScript',
   'TypeScript',
   'React',
   'Node.js',
-  'Flask',
-  'APIs REST',
+  'APIs RESTful',
   'Pytest',
   'TDD / SDD',
   'CI/CD (GitHub Actions)',
-  'IA & Prompt Eng.',
+  'LLMs & Prompt Eng.',
+  'Postman',
+  'Tailwind / Bootstrap',
   'Git / GitHub',
 ];
 
@@ -96,39 +98,36 @@ export default function CV() {
           <motion.div variants={fadeUp} custom={2}>
             <SectionHeading icon={<User size={18} />} title="Resumo Profissional" />
             <p className="text-text-secondary text-sm leading-relaxed">
-              Desenvolvedor Full Stack com foco em Python, JavaScript/TypeScript, React, Node.js, Flask e APIs REST. Desenvolvo aplicações web e integrações com IA, aplicando testes automatizados com Pytest, TDD, CI/CD e GitHub Actions para entregar soluções mais confiáveis.
+              Desenvolvedor Full Stack com foco em desenvolvimento web moderno, criação de APIs REST e testes automatizados. Trabalho com o ecossistema Python (Flask), JavaScript/TypeScript e React, aplicando IA e automação para resolver problemas reais de negócio.
             </p>
             <p className="text-text-secondary text-sm leading-relaxed mt-2">
-              Possuo 10+ projetos práticos, incluindo o <strong>JobFit AI</strong> (SaaS de otimização de currículos e matching de vagas), suíte de testes de API de e-commerce e sistemas de CRM. Como fundador da <strong>AZ1 Agência Digital</strong>, desenvolvo soluções web e integrações sob medida.
+              Graduando em Análise e Desenvolvimento de Sistemas pela <strong>Faculdade Impacta</strong>, unindo base teórica sólida à prática diária na <strong>AZ1 Agência Digital</strong> e em produtos próprios como o <strong>JobFit AI</strong>.
             </p>
           </motion.div>
 
           {/* Experiência / Projetos Técnicos */}
           <motion.div variants={fadeUp} custom={3}>
-            <SectionHeading icon={<Briefcase size={18} />} title="Projetos & Experiência" />
+            <SectionHeading icon={<Briefcase size={18} />} title="Experiência Profissional" />
             <div className="space-y-6">
               {/* AZ1 Agência Digital */}
               <div className="border-l-2 border-accent/40 pl-4 ml-1">
                 <h4 className="text-text-primary font-semibold text-sm">
-                  Fundador & Desenvolvedor —{' '}
+                  Desenvolvedor Full Stack —{' '}
                   <span className="text-accent">AZ1 Agência Digital</span>
                 </h4>
                 <span className="text-xs text-text-secondary">Dez de 2025 — Atual</span>
                 <ul className="mt-2 space-y-1.5 text-text-secondary text-xs sm:text-sm list-disc list-inside">
                   <li>
-                    <strong className="text-text-primary">JobFit AI:</strong> desenvolvi SaaS de otimização de currículo e matching de vagas com IA.
+                    <strong className="text-text-primary">JobFit AI:</strong> SaaS próprio para matching de vagas e otimização de currículos com LLMs e backend Python/Flask.
                   </li>
                   <li>
-                    <strong className="text-text-primary">QA E-commerce API:</strong> suíte com 15+ testes em Pytest (JWT, CRUD, schema validation) e CI/CD via GitHub Actions.
+                    <strong className="text-text-primary">Studio Go Interiores:</strong> entrega de landing page com foco em geração de leads, SEO técnico e performance.
                   </li>
                   <li>
-                    <strong className="text-text-primary">CRM Barbearia:</strong> sistema de agendamento e gestão de clientes em Python e Flask.
+                    <strong className="text-text-primary">QA &amp; DevOps:</strong> suítes de testes em Pytest (JWT, CRUD, schemas) e esteiras CI/CD com GitHub Actions.
                   </li>
                   <li>
-                    <strong className="text-text-primary">Landing Pages:</strong> entregas de alta conversão (Studio Go Interiores em HTML/CSS/JS e LP B2B em React).
-                  </li>
-                  <li>
-                    <strong className="text-text-primary">Automação de Arquivos:</strong> organizador automático em Python (pathlib, shutil) com logs em CSV.
+                    <strong className="text-text-primary">Consultoria Técnica:</strong> levantamento de requisitos, modelagem funcional e entregas ágeis.
                   </li>
                 </ul>
               </div>
@@ -136,13 +135,14 @@ export default function CV() {
               {/* Experiência Anterior */}
               <div className="border-l-2 border-accent/40 pl-4 ml-1">
                 <h4 className="text-text-primary font-semibold text-sm">
-                  Logística, Vendas e Atendimento ao Cliente
+                  Operações, Logística, Dados &amp; Vendas Consultivas
                 </h4>
-                <span className="text-xs text-text-secondary">2010 — 2021 (Unival, Axxio, Softex, Brancaleone)</span>
+                <span className="text-xs text-text-secondary">2010 — 2021 (Unival, Modax, Softex, Brancaleone)</span>
                 <ul className="mt-2 space-y-1.5 text-text-secondary text-xs sm:text-sm list-disc list-inside">
-                  <li>Gerenciamento de estoque em grande escala (~800 mil peças) com acuracidade de dados.</li>
-                  <li>Cadastramento de 10 mil+ itens em CRM/e-commerce e atendimento a 500+ clientes.</li>
-                  <li>Gestão comercial do contato ao fechamento, gerando R$ 80k+ em vendas em um quadrimestre.</li>
+                  <li><strong className="text-text-primary">Unival Válvulas (2019–2021):</strong> controle de inventário (+800 mil peças / 500 variações) em CRM/ERP e pedidos corporativos críticos.</li>
+                  <li><strong className="text-text-primary">Modax Comércio Exterior (2017–2018):</strong> estruturação e higienização de 10.000+ itens (SKU e dados fiscais) em CRM e e-commerce.</li>
+                  <li><strong className="text-text-primary">Softex Estofados (2013–2017):</strong> atendimento consultivo a 500+ clientes e R$ 80 mil+ em vendas brutas em um quadrimestre.</li>
+                  <li><strong className="text-text-primary">Imobiliária Brancaleone (2010–2011):</strong> controle financeiro/cadastral de ~100 clientes e rotinas administrativas.</li>
                 </ul>
               </div>
             </div>
@@ -151,12 +151,21 @@ export default function CV() {
           {/* Formação */}
           <motion.div variants={fadeUp} custom={5}>
             <SectionHeading icon={<GraduationCap size={18} />} title="Formação Acadêmica" />
-            <div className="border-l-2 border-accent/40 pl-4 ml-1">
-              <h4 className="text-text-primary font-semibold text-sm">
-                Análise e Desenvolvimento de Sistemas
-              </h4>
-              <p className="text-text-secondary text-sm">Faculdade Impacta Tecnologia</p>
-              <span className="text-xs text-text-secondary">Fev. 2023 — Jun. 2026</span>
+            <div className="space-y-4">
+              <div className="border-l-2 border-accent/40 pl-4 ml-1">
+                <h4 className="text-text-primary font-semibold text-sm">
+                  Análise e Desenvolvimento de Sistemas
+                </h4>
+                <p className="text-text-secondary text-sm">Faculdade Impacta Tecnologia</p>
+                <span className="text-xs text-text-secondary">Fev. 2023 — Jun. 2026 (Cursando)</span>
+              </div>
+              <div className="border-l-2 border-accent/40 pl-4 ml-1">
+                <h4 className="text-text-primary font-semibold text-sm">
+                  Tecnologia em Redes de Computadores
+                </h4>
+                <p className="text-text-secondary text-sm">Faculdade Eniac</p>
+                <span className="text-xs text-text-secondary">2010 — 2013</span>
+              </div>
             </div>
           </motion.div>
         </div>
@@ -180,13 +189,13 @@ export default function CV() {
 
           {/* Certificações */}
           <motion.div variants={fadeUp} custom={4}>
-            <SectionHeading icon={<Award size={18} />} title="Certificações (DIO)" />
+            <SectionHeading icon={<Award size={18} />} title="Certificações" />
             <ul className="space-y-1.5 text-xs sm:text-sm text-text-secondary list-disc list-inside">
-              <li>Fundamentos de Banco de Dados e SQL</li>
-              <li>Tratamento de Exceções e Depuração em Python</li>
-              <li>Trabalhando com Arquivos e Dados Externos em Python</li>
-              <li>Programação Orientada a Objetos com Python</li>
-              <li>Copiloto Microsoft para Consultas SQL</li>
+              <li>Desafios de Projetos: Crie Um Portfólio Vencedor</li>
+              <li>Acelere sua Aprendizagem com IA: NotebookLM</li>
+              <li>Onboarding + IA para Acelerar o Desenvolvimento</li>
+              <li>Utilizando Copilotos de Desenvolvimento de Software</li>
+              <li>Conhecendo a Linguagem de Programação Python</li>
             </ul>
           </motion.div>
 
@@ -200,7 +209,7 @@ export default function CV() {
               </li>
               <li>
                 Inglês —{' '}
-                <span className="text-text-primary font-medium">Intermediário</span>
+                <span className="text-text-primary font-medium">Limited Working (Intermediário)</span>
               </li>
             </ul>
           </motion.div>

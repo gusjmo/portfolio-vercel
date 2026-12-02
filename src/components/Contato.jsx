@@ -67,7 +67,8 @@ export default function Contato() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert('Mensagem enviada!');
+    const text = `Olá Gustavo! Vim pelo seu portfólio (gusjmo.vercel.app).\n\nNome: ${form.nome}\nE-mail: ${form.email}\nMensagem: ${form.mensagem}`;
+    window.open(`https://wa.me/5511971707063?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
     setForm({ nome: '', email: '', mensagem: '' });
   };
 
