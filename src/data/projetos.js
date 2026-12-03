@@ -50,7 +50,7 @@ const projetos = [
     descricao: "Plataforma completa de agendamentos e CRM para estabelecimentos locais desenvolvida em Python e Flask.",
     stack: ["Python", "Flask", "HTML", "CSS"],
     github: "https://github.com/gusjmo/impacta",
-    demo: "https://impacta.vercel.app/",
+    demo: "https://barbeariagusjmo.vercel.app/",
     destaque: false,
     cor: "#f43f5e",
   },
