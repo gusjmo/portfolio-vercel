@@ -19,7 +19,7 @@ export default function ProjectCard({ project }) {
             src={imagem}
             alt={displayTitle}
             loading="lazy"
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
           />
         ) : (
           <div
@@ -42,25 +42,26 @@ export default function ProjectCard({ project }) {
           }}
         />
 
-        {/* Floating Badges */}
-        <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+        {/* Floating Badges (estilo Studio GO: categoria no canto inferior esquerdo, destaque no superior direito) */}
+        <span
+          className="absolute left-3 bottom-3 text-[11px] font-semibold tracking-wider uppercase px-3 py-1 rounded-full backdrop-blur-md"
+          style={{
+            backgroundColor: 'rgba(11, 15, 25, 0.85)',
+            color: cor || '#a5b4fc',
+            border: `1px solid ${cor || '#6366f1'}66`,
+          }}
+        >
+          {categoria}
+        </span>
+        {destaque && (
           <span
-            className="text-xs font-semibold px-2.5 py-1 rounded-full backdrop-blur-md"
-            style={{
-              backgroundColor: 'rgba(11, 15, 25, 0.78)',
-              color: cor || '#a5b4fc',
-              border: `1px solid ${cor || '#6366f1'}66`,
-            }}
+            className="absolute top-3 right-3 flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full text-amber-300 border border-amber-400/50 backdrop-blur-md"
+            style={{ backgroundColor: 'rgba(11, 15, 25, 0.85)' }}
           >
-            {categoria}
+            <Star size={12} className="fill-amber-400" />
+            Destaque
           </span>
-          {destaque && (
-            <span className="flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/40 backdrop-blur-md">
-              <Star size={12} className="fill-amber-400" />
-              Destaque
-            </span>
-          )}
-        </div>
+        )}
       </div>
 
       {/* Card Body */}

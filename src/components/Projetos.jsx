@@ -55,7 +55,7 @@ export default function Projetos() {
   };
 
   return (
-    <section id="projetos" className="py-20 px-6 max-w-6xl mx-auto">
+    <section id="projetos" className="py-16 px-6 max-w-6xl mx-auto">
       {/* Section Title */}
       <motion.div
         className="text-center mb-10"
