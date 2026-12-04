@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#061412"/>
+  <rect x="64" y="54" width="672" height="392" rx="22" fill="#0b1d19" stroke="#065f46" stroke-width="2"/>
+  <circle cx="98" cy="88" r="7" fill="#ef4444"/>
+  <circle cx="122" cy="88" r="7" fill="#f59e0b"/>
+  <circle cx="146" cy="88" r="7" fill="#10b981"/>
+  <text x="180" y="93" fill="#6ee7b7" font-family="Consolas, monospace" font-size="14">pytest -v --cov=api</text>
+  <text x="92" y="148" fill="#34d399" font-family="Consolas, monospace" font-size="17">PASSED tests/test_auth_jwt.py::test_login_token</text>
+  <text x="92" y="184" fill="#34d399" font-family="Consolas, monospace" font-size="17">PASSED tests/test_products.py::test_crud_schema</text>
+  <text x="92" y="220" fill="#34d399" font-family="Consolas, monospace" font-size="17">PASSED tests/test_orders.py::test_checkout_flow</text>
+  <text x="92" y="256" fill="#34d399" font-family="Consolas, monospace" font-size="17">PASSED tests/test_security.py::test_rate_limit</text>
+  <rect x="92" y="302" width="616" height="102" rx="14" fill="#064e3b" fill-opacity="0.5" stroke="#10b981"/>
+  <text x="120" y="344" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="800">15+ Testes Automatizados • 100% Passed</text>
+  <text x="120" y="378" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="15">Pytest • JWT Auth • JSON Schema Validation • GitHub Actions CI/CD</text>
+</svg>

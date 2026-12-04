@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#13091f"/>
+  <rect x="64" y="54" width="672" height="392" rx="22" fill="#1b0f2b" stroke="#9333ea" stroke-width="2"/>
+  <rect x="92" y="88" width="190" height="28" rx="14" fill="#a855f7" fill-opacity="0.22"/>
+  <text x="187" y="107" text-anchor="middle" fill="#d8b4fe" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">DADOS &amp; FINANÇAS</text>
+  <text x="92" y="158" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="800">Análise de Portfólios &amp; Rolling Beta</text>
+  <!-- Chart line -->
+  <polyline points="92,350 178,318 264,330 350,272 436,288 522,230 608,242 708,192" stroke="#c084fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="92,374 178,360 264,366 350,334 436,344 522,304 608,314 708,284" stroke="#34d399" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <text x="92" y="408" fill="#d8b4fe" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600">Python • Pandas • Statsmodels • APIs BCB / CVM</text>
+</svg>
